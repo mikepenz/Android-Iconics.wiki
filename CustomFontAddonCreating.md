@@ -1,5 +1,3 @@
-#CustomFontAddonCreation
-
 This is the old guide how you can manually create a font addon for your project. The prefered way of doing this is using this tool: [android-iconics.mikepenz.com](android-iconics.mikepenz.com)
 
 If you plan to use an existing icon font, one provided by your design team, or if you have an svg and want to use it as drawable just follow those simple steps.

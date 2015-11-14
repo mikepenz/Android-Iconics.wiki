@@ -1,0 +1,6 @@
+Welcome to the Android-Iconics wiki!
+
+Most information is already described in the README or shown in the sample application. 
+
+
+# Overview

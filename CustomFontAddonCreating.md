@@ -2,19 +2,19 @@ This is the old guide how you can manually create a font addon for your project.
 
 If you plan to use an existing icon font, one provided by your design team, or if you have an svg and want to use it as drawable just follow those simple steps.
 
-####1. Create the icon font (not required if you already have one)
+## 1. Create the icon font (not required if you already have one)
 Open [Fontello](http://fontello.com) or [IcoMoon](http://icomoon.io) and select the icons you need. Add your vectors (.svg) and then just download the font.
 
-####1.2. Add the font to your project
+### 1.2. Add the font to your project
 - Unpack the .zip you just downloaded and add the *.ttf to your project under `src/main/assets/fonts`
 - In the next step you will have to know the unicode value for the icons
  - this information can be found in the `fontello-codes.css` (if you used fontello)
  - or in the style.css (if you used icomoon)
 
-####2. Implement your CustomFont
+## 2. Implement your CustomFont
 - Great you got your IconFont and you know which unicode character displays which icon. Now you can create your own font with it. You have to options 2.1. or 2.2.
 
-#####2.1. Implement as GenericFont
+### 2.1. Implement as GenericFont
 - To implement a GenericFont just provide the mapping before you use the Iconics. (best inside a [CustomApplication](https://github.com/mikepenz/Android-Iconics/blob/develop/app/src/main/java/com/mikepenz/iconics/sample/CustomApplication.java))
 
 ```java
@@ -33,7 +33,7 @@ Iconics.registerFont(gf2);
 new IconicsDrawable(this).icon("gmf-person").sizeDp(24);
 ```
 
-#####2.2. Implement as CustomFont
+### 2.2. Implement as CustomFont
 - A more complex but easier to use / more safe implementation is to create a CustomFont.
 - For a QuickStart just use the [CustomFont](https://github.com/mikepenz/Android-Iconics/blob/develop/app/src/main/java/com/mikepenz/iconics/sample/typeface/CustomFont.java) used in the Sample app
 - A CustomFont has to implement the `ITypeface` interface, and can then be easily used as any of the provided fonts

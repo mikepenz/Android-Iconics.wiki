@@ -37,9 +37,9 @@ For `CheckableTextView` also available this attributes
 Available variants:
 
  - start
- - end
  - top
  - end
+ - bottom
  - all
 
 ## Attributes priority:

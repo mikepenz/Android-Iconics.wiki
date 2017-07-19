@@ -5,3 +5,4 @@ Most information is already described in the README or shown in the sample appli
 
 # Overview
 * [CustomFontAddonCreating](CustomFontAddonCreating)
+* [Iconics views](Iconics-views)

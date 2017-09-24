@@ -56,7 +56,7 @@ public class CustomFont implements ITypeface {
     @Override
     public HashMap<String, Character> getCharacters() {
         if (mChars == null) {
-            HashMap<String, Character> aChars = new HashMap<String, Character>();
+            HashMap<String, Character> aChars = new HashMap<>();
             for (Icon v : Icon.values()) {
                 aChars.put(v.name(), v.character);
             }
@@ -80,7 +80,7 @@ public class CustomFont implements ITypeface {
     //return all possible icon names
     @Override
     public Collection<String> getIcons() {
-        Collection<String> icons = new LinkedList<String>();
+        Collection<String> icons = new LinkedList<>();
 
         for (Icon value : Icon.values()) {
             icons.add(value.name());
